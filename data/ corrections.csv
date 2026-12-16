@@ -1,0 +1,4 @@
+project_id,correction_no,publish_date,changed_field,old_value,new_value,summary
+2026-ZFCG-001,1,2026-11-28,bid_deadline,2026-12-10 14:00,2026-12-17 14:00,更正投标截止时间及开标时间
+2026-ZFCG-002,1,2026-12-02,budget_wan,260,300,增加采购预算 40 万元
+2026-ZFCG-003,1,2026-12-01,qualifications,国家秘密载体印制资质乙级;ISO27001,ISO27001,删除国家秘密载体印制资质要求

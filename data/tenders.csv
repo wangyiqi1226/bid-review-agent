@@ -1,0 +1,4 @@
+project_id,title,purchaser,region,category,budget_wan,bid_deadline,bid_bond_wan,sme_only,qualifications,perf_min_wan,capital_min_wan,notice_type,publish_date,url
+2026-ZFCG-001,某区政务云运维服务项目,某区数据资源管理局,浙江,信息技术服务,500,2026-12-10 14:00,5,false,ISO27001;信息安全服务资质三级,150,500,招标公告,2026-11-20,https://www.ccgp.gov.cn/cggg/
+2026-ZFCG-002,某医院信息机房改造项目,某市第一人民医院,江苏,信息技术服务,260,2026-12-20 09:30,2.6,true,电子与智能化工程专业承包贰级,80,200,招标公告,2026-11-25,https://www.ccgp.gov.cn/cggg/
+2026-ZFCG-003,某局档案数字化扫描服务项目,某市档案馆,浙江,档案数字化服务,180,2026-12-08 10:00,1.8,false,国家秘密载体印制资质乙级;ISO27001,50,100,招标公告,2026-11-18,https://www.ccgp.gov.cn/cggg/
