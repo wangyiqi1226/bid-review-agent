@@ -1,0 +1,8 @@
+{"id":"s01","type":"single","question":"2026-ZFCG-001 的投标保证金是多少？","gold_sources":["notices/2026-ZFCG-001__招标公告__2026-11-20.json"],"gold_answer":"5 万元"}
+{"id":"s02","type":"single","question":"2026-ZFCG-001 的资格要求里需要哪些资质证书？","gold_sources":["notices/2026-ZFCG-001__招标公告__2026-11-20.json"],"gold_answer":"ISO27001、信息安全服务资质三级"}
+{"id":"c01","type":"correction","question":"2026-ZFCG-001 现在的投标截止时间是什么时候？","gold_sources":["notices/2026-ZFCG-001__更正公告1__2026-11-28.json"],"gold_answer":"2026-12-17 14:00"}
+{"id":"c02","type":"correction","question":"2026-ZFCG-003 更正后还要求国家秘密载体印制资质吗？","gold_sources":["notices/2026-ZFCG-003__更正公告1__2026-12-01.json"],"gold_answer":"不再要求，仅要求 ISO27001"}
+{"id":"m01","type":"multi_hop","question":"2026-ZFCG-002 更正后的预算和投标保证金分别是多少？","gold_sources":["notices/2026-ZFCG-002__更正公告1__2026-12-02.json","notices/2026-ZFCG-002__招标公告__2026-11-25.json"],"gold_answer":"预算 300 万元，保证金 2.6 万元"}
+{"id":"n01","type":"no_answer","question":"2026-ZFCG-999 的中标人是谁？","gold_sources":[],"gold_answer":null}
+{"id":"n02","type":"no_answer","question":"2026-ZFCG-001 中标候选人公示里报价最低的是哪家？","gold_sources":[],"gold_answer":null}
+{"id":"f01","type":"followup","history":[{"role":"user","content":"2026-ZFCG-001 预算多少？"}],"question":"那需要什么资质？","gold_sources":["notices/2026-ZFCG-001__招标公告__2026-11-20.json"],"gold_answer":"ISO27001、信息安全服务资质三级"}
