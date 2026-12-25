@@ -25,7 +25,7 @@ def get_db()->Chroma:
     )
 
 @lru_cache
-def get_encoder()->HuggingFaceEmbeddings:
+def get_reranker()->HuggingFaceEmbeddings:
     return HuggingFaceEmbeddings(
         model_name=settings.rerank_model
     )
