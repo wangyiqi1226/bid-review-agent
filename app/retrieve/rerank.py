@@ -3,7 +3,7 @@ from app.config import settings
 from app.runtime import get_reranker
 from app.types import Hit
 
-def rerank_hits(query:str,hits:lits[Hit],
+def rerank_hits(query:str,hits:list[Hit],
                 top_n:int|None=None,
                 threshold:float | None=None)->list[Hit]:
     top_n=top_n or settings.rerank_top_n
