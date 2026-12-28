@@ -31,7 +31,7 @@ def hybrid_search(query:str,k_recall:int | None=None,
         vec_rank.append(cid)
 
     bm_rank=[]
-    for cid,score,text,source in get_bm25.search(query,k=k_recall,where=where):
+    for cid,score,text,source in get_bm25().search(query,k=k_recall,where=where):
         pool.setdefault(cid,Hit(chunk_id=cid,text=text,source=source))
         pool[cid].bm25_score=score
         bm_rank.append(cid)

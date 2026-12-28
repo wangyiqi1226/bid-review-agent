@@ -17,24 +17,24 @@ class BM25store:
     def __init__(self,ids,texts,sources,metas=None):
         self.ids,self.texts,self.sources = ids,texts,sources
         self.metas=metas or [{} for _ in texts]
-        self.index=BM250kapi([tokenize(t) or [""] for t in text ])if text else None
+        self.index=BM25Okapi([tokenize(t) or [""] for t in texts ])if texts else None
 
     def search(self,query:str,k:int=30,where:dict|None=None):
-        if not sele.index:
+        if not self.index:
             return []
         scores=[float(s) for s in self.index.get_scores(tokenize(query))]
         where=where or {}
         order=[i for i in sorted(range(len(scores)),key=lambda i:-scores[i])
                if all((self.metas[i] or {}).get(kk)== vv for kk,vv in where.items())][:k]
-        return [(self.ids[i],socres[i],self.text[i],self.sources[i]) for i in order]
+        return [(self.ids[i],scores[i],self.texts[i],self.sources[i]) for i in order]
 
 _cache:BM25Store | None = None
 def get_bm25()->BM25store:
     global _cache
     if _cache is None:
-        p=Path(Settings.bm25_path)
+        p=Path(settings.bm25_path)
         if not p.exists():
             raise FileNotFoundError("bm25 索引不存在，先执行 python -m app.ingest.indexer")
         payload=pickle.loads(p.read_bytes())
         _cache=BM25store(payload["ids"],payload["texts"],payload["sources"],payload["metas"])
-        return _cache
+    return _cache
