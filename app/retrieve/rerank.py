@@ -16,4 +16,4 @@ def rerank_hits(query:str,hits:list[Hit],
         h.rerank_score=float(s)
 
     ranked=sorted(hits,key=lambda h: -(h.rerank_score or 0.0))[:top_n]
-    return [h for h in ranked if (h.rerank_score or 0.0) >= thershold]
+    return [h for h in ranked if (h.rerank_score or 0.0) >= threshold]
