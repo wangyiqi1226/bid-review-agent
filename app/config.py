@@ -33,7 +33,7 @@ class Settings(BaseSettings):
     chunk_overlap: int=80
     recall_k: int=30
     rerank_top_n: int=5
-    rerank_threshold: float=-2.0
+    rerank_threshold: float=-2.0  #由eval/tune_threshold.py在golden.jsonl上扫出
 
     max_steps: int=6
     window: int=8

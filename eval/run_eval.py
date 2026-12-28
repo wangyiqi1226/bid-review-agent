@@ -6,6 +6,14 @@ from app.config import settings
 from app.retrieve.api import retrieve
 from collections import defaultdict
 
+from langchain_core.messages import HumanMessage
+from app.retrieve.rewrite import rewrite
+
+def _query(r: dict) -> str:
+    hist = [HumanMessage(content=m["content"]) for m in r.get("history", []) if m.get("role") == "user"]
+    return rewrite(r["question"], hist) if hist else r["question"]
+
+
 def evaluate(path: str="eval/golden.jsonl",k: int=5,
              threshold: float |None=None)->dict:
     row=[json.loads(l) for l in Path(path).read_text(encoding="utf-8").splitlines() if l.split()]
@@ -20,7 +28,8 @@ def evaluate(path: str="eval/golden.jsonl",k: int=5,
 
     for r in row:
         t=r["type"]
-        ranked = retrieve(r["question"],top_n=k,threshold=threshold)
+        q = _query(r)
+        ranked = retrieve(q,top_n=k,threshold=threshold)
         sources = [h.source for h in ranked]
 
         if t=="no_answer":
@@ -40,7 +49,7 @@ def evaluate(path: str="eval/golden.jsonl",k: int=5,
             by_type[t]["hit"].append(1.0 if ok else 0.0)
             by_type[t]["rr"].append(1.0 /rank if rank else 0.0)
 
-        details.append({"id":r["id"],"type":t,"ok":ok,"sources":sources})
+        details.append({"id":r["id"],"type":t,"ok":ok,"sources":sources,"query":q})
 
     by_type_report:dict[str,dict]={}
     for t,v in by_type.items():

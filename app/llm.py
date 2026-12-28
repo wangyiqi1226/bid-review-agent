@@ -2,14 +2,13 @@ from __future__ import annotations
 from functools import lru_cache
 from langchain_openai import ChatOpenAI
 from app.config import settings
-from app.config import settings
 
 
 def get_llm(model:str |None=None,temperature:float = 0.0,streaming: bool=False)->ChatOpenAI:
     return ChatOpenAI(
         model=model or settings.llm_model,
         base_url=settings.base_url,
-        api_key=settings.api_key,
+        api_key=settings.deepseek_api_key,
         temperature=temperature,
         streaming=streaming,
         timeout=90,

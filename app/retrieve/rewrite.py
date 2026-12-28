@@ -1,7 +1,7 @@
 from __future__ import annotations
 from langchain_core.messages import BaseMessage
 from langchain_core.output_parsers import StrOutputParser
-from langchain_core.prompts import ChatPromptTemplate,MessagePromptTemplate
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from app.llm import get_rewriter
 
 _PROMPT = ChatPromptTemplate.from_messages([

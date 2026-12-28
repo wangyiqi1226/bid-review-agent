@@ -17,7 +17,7 @@ def hybrid_search(query:str,k_recall:int | None=None,
                   w_vec:float=1.0,w_bm25:float=1.0,
                   where:dict | None=None)->list[Hit]:
     k_recall=k_recall or settings.recall_k
-    k_final=k_final or settings.rerank_top_n
+    k_final=k_final or settings.recall_k
     where=where or None
     pool:dict[str,Hit]={}
     vec_rank=[]

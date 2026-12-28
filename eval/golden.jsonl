@@ -6,3 +6,55 @@
 {"id":"n01","type":"no_answer","question":"2026-ZFCG-999 的中标人是谁？","gold_sources":[],"gold_answer":null}
 {"id":"n02","type":"no_answer","question":"2026-ZFCG-001 中标候选人公示里报价最低的是哪家？","gold_sources":[],"gold_answer":null}
 {"id":"f01","type":"followup","history":[{"role":"user","content":"2026-ZFCG-001 预算多少？"}],"question":"那需要什么资质？","gold_sources":["notices/2026-ZFCG-001__招标公告__2026-11-20.json"],"gold_answer":"ISO27001、信息安全服务资质三级"}
+{"id":"s03","type":"single","question":"2026-ZFCG-004 的预算金额是多少？","gold_sources":["notices/2026-ZFCG-004__招标公告__2026-11-27.json"],"gold_answer":"800 万元"}
+{"id":"s04","type":"single","question":"2026-ZFCG-005 的预算金额是多少？","gold_sources":["notices/2026-ZFCG-005__招标公告__2026-11-29.json"],"gold_answer":"420 万元"}
+{"id":"s05","type":"single","question":"2026-ZFCG-006 的投标保证金是多少？","gold_sources":["notices/2026-ZFCG-006__招标公告__2026-12-01.json"],"gold_answer":"0.9 万元"}
+{"id":"s06","type":"single","question":"2026-ZFCG-007 对投标人的测绘资质有什么要求？","gold_sources":["notices/2026-ZFCG-007__招标公告__2026-12-02.json"],"gold_answer":"测绘资质乙级及以上"}
+{"id":"s07","type":"single","question":"2026-ZFCG-008 的类似业绩要求是多少万元？","gold_sources":["notices/2026-ZFCG-008__招标公告__2026-12-03.json"],"gold_answer":"100 万元"}
+{"id":"s08","type":"single","question":"2026-ZFCG-009 对投标人注册资本的要求是多少？","gold_sources":["notices/2026-ZFCG-009__招标公告__2026-12-04.json"],"gold_answer":"不低于 100 万元"}
+{"id":"s09","type":"single","question":"2026-ZFCG-010 是否专门面向中小企业采购？","gold_sources":["notices/2026-ZFCG-010__招标公告__2026-12-04.json"],"gold_answer":"是，专门面向中小企业采购，须提供《中小企业声明函》"}
+{"id":"s10","type":"single","question":"2026-ZFCG-011 的最高限价是多少？","gold_sources":["notices/2026-ZFCG-011__招标公告__2026-11-24.json"],"gold_answer":"980 万元"}
+{"id":"s11","type":"single","question":"2026-ZFCG-012 的特定资格要求是什么？","gold_sources":["notices/2026-ZFCG-012__招标公告__2026-11-26.json"],"gold_answer":"电子与智能化工程专业承包贰级及以上"}
+{"id":"s12","type":"single","question":"2026-ZFCG-013 的类似业绩要求是多少万元？","gold_sources":["notices/2026-ZFCG-013__招标公告__2026-11-28.json"],"gold_answer":"120 万元"}
+{"id":"s13","type":"single","question":"2026-ZFCG-014 的投标保证金是多少？","gold_sources":["notices/2026-ZFCG-014__招标公告__2026-11-30.json"],"gold_answer":"5.6 万元"}
+{"id":"s14","type":"single","question":"2026-ZFCG-015 的预算金额是多少？","gold_sources":["notices/2026-ZFCG-015__招标公告__2026-11-21.json"],"gold_answer":"120 万元"}
+{"id":"s15","type":"single","question":"2026-ZFCG-016 是否专门面向中小企业采购？","gold_sources":["notices/2026-ZFCG-016__招标公告__2026-12-05.json"],"gold_answer":"是，专门面向中小企业采购，须提供《中小企业声明函》"}
+{"id":"s16","type":"single","question":"2026-ZFCG-017 的特定资格要求是什么？","gold_sources":["notices/2026-ZFCG-017__招标公告__2026-12-06.json"],"gold_answer":"CMMI3 级及以上评估证书、ISO27001 信息安全管理体系认证证书"}
+{"id":"s17","type":"single","question":"2026-ZFCG-018 的预算金额是多少？","gold_sources":["notices/2026-ZFCG-018__招标公告__2026-12-07.json"],"gold_answer":"190 万元"}
+{"id":"s18","type":"single","question":"2026-ZFCG-019 对投标人的体系认证要求是什么？","gold_sources":["notices/2026-ZFCG-019__招标公告__2026-12-08.json"],"gold_answer":"ISO27001、ISO20000"}
+{"id":"s19","type":"single","question":"2026-ZFCG-020 的类似业绩要求是多少万元？","gold_sources":["notices/2026-ZFCG-020__招标公告__2026-12-09.json"],"gold_answer":"150 万元"}
+{"id":"s20","type":"single","question":"2026-ZFCG-021 的特定资格要求是什么？","gold_sources":["notices/2026-ZFCG-021__招标公告__2026-12-10.json"],"gold_answer":"建筑装修装饰工程专业承包贰级及以上"}
+{"id":"c07","type":"correction","question":"2026-ZFCG-004 更正后的投标截止时间是什么时候？","gold_sources":["notices/2026-ZFCG-004__更正公告1__2026-12-10.json"],"gold_answer":"2027-01-06 09:30"}
+{"id":"c08","type":"correction","question":"2026-ZFCG-005 更正后还需要 ISO27001 认证吗？","gold_sources":["notices/2026-ZFCG-005__更正公告1__2026-12-12.json"],"gold_answer":"不再要求，仅要求 CCRC 信息安全服务资质三级及以上"}
+{"id":"c09","type":"correction","question":"2026-ZFCG-006 更正后的投标截止时间是什么时候？","gold_sources":["notices/2026-ZFCG-006__更正公告1__2026-12-08.json"],"gold_answer":"2026-12-24 15:00"}
+{"id":"c10","type":"correction","question":"2026-ZFCG-007 更正后的预算金额是多少？","gold_sources":["notices/2026-ZFCG-007__更正公告1__2026-12-16.json"],"gold_answer":"600 万元"}
+{"id":"c11","type":"correction","question":"2026-ZFCG-011 更正后的投标截止时间是什么时候？","gold_sources":["notices/2026-ZFCG-011__更正公告1__2026-12-15.json"],"gold_answer":"2026-12-29 09:30"}
+{"id":"c12","type":"correction","question":"2026-ZFCG-017 更正后的预算金额是多少？","gold_sources":["notices/2026-ZFCG-017__更正公告1__2026-12-16.json"],"gold_answer":"260 万元"}
+{"id":"c13","type":"correction","question":"2026-ZFCG-025 更正后的预算金额是多少？","gold_sources":["notices/2026-ZFCG-025__更正公告1__2026-12-22.json"],"gold_answer":"145 万元"}
+{"id":"c14","type":"correction","question":"2026-ZFCG-030 最新一次更正后的投标截止时间是什么时候？","gold_sources":["notices/2026-ZFCG-030__更正公告2__2026-12-22.json"],"gold_answer":"2027-01-26 09:30"}
+{"id":"m06","type":"multi_hop","question":"2026-ZFCG-008 更正后的预算和最新投标截止时间分别是多少？","gold_sources":["notices/2026-ZFCG-008__更正公告2__2026-12-20.json","notices/2026-ZFCG-008__更正公告1__2026-12-09.json"],"gold_answer":"预算 350 万元，最新投标截止时间 2027-01-05 14:30"}
+{"id":"m07","type":"multi_hop","question":"2026-ZFCG-004 的预算和投标保证金分别是多少？","gold_sources":["notices/2026-ZFCG-004__招标公告__2026-11-27.json"],"gold_answer":"预算 800 万元，投标保证金 8 万元"}
+{"id":"m08","type":"multi_hop","question":"2026-ZFCG-030 更正后的预算和最新投标截止时间分别是多少？","gold_sources":["notices/2026-ZFCG-030__更正公告2__2026-12-22.json","notices/2026-ZFCG-030__更正公告1__2026-12-14.json"],"gold_answer":"预算 850 万元，最新投标截止时间 2027-01-26 09:30"}
+{"id":"m09","type":"multi_hop","question":"2026-ZFCG-003 更正前后，特定资格要求分别是什么？","gold_sources":["notices/2026-ZFCG-003__更正公告1__2026-12-01.json","notices/2026-ZFCG-003__招标公告__2026-11-18.json"],"gold_answer":"更正前要求国家秘密载体印制资质乙级及 ISO27001；更正后仅要求 ISO27001"}
+{"id":"m10","type":"multi_hop","question":"2026-ZFCG-001 和 2026-ZFCG-002 更正后的预算分别是多少？","gold_sources":["notices/2026-ZFCG-002__更正公告1__2026-12-02.json","notices/2026-ZFCG-001__招标公告__2026-11-20.json","notices/2026-ZFCG-002__招标公告__2026-11-25.json"],"gold_answer":"001 为 500 万元，002 更正后为 300 万元"}
+{"id":"m11","type":"multi_hop","question":"2026-ZFCG-013 和 2026-ZFCG-025 更正后的预算分别是多少？","gold_sources":["notices/2026-ZFCG-013__更正公告1__2026-12-10.json","notices/2026-ZFCG-025__更正公告1__2026-12-22.json"],"gold_answer":"013 更正后为 410 万元，025 更正后为 145 万元"}
+{"id":"m12","type":"multi_hop","question":"2026-ZFCG-026 的预算和投标保证金分别是多少？","gold_sources":["notices/2026-ZFCG-026__招标公告__2026-12-15.json"],"gold_answer":"预算 540 万元，投标保证金 5.4 万元"}
+{"id":"m13","type":"multi_hop","question":"2026-ZFCG-007 更正后的预算和原公告的投标保证金分别是多少？","gold_sources":["notices/2026-ZFCG-007__更正公告1__2026-12-16.json","notices/2026-ZFCG-007__招标公告__2026-12-02.json"],"gold_answer":"更正后预算 600 万元，投标保证金 6.5 万元"}
+{"id":"m14","type":"multi_hop","question":"2026-ZFCG-012 和 2026-ZFCG-016 的预算分别是多少？","gold_sources":["notices/2026-ZFCG-012__招标公告__2026-11-26.json","notices/2026-ZFCG-016__招标公告__2026-12-05.json"],"gold_answer":"012 为 240 万元，016 为 310 万元"}
+{"id":"n09","type":"no_answer","question":"2026-ZFCG-004 的中标人是谁？","gold_sources":[],"gold_answer":null}
+{"id":"n10","type":"no_answer","question":"2026-ZFCG-010 的履约保证金比例是多少？","gold_sources":[],"gold_answer":null}
+{"id":"n11","type":"no_answer","question":"2026-ZFCG-007 的项目负责人是谁？","gold_sources":[],"gold_answer":null}
+{"id":"n12","type":"no_answer","question":"2026-ZFCG-005 的中标候选人报价是多少？","gold_sources":[],"gold_answer":null}
+{"id":"n13","type":"no_answer","question":"2026-ZFCG-031 的预算金额是多少？","gold_sources":[],"gold_answer":null}
+{"id":"n14","type":"no_answer","question":"2026-ZFCG-015 的评标委员会成员名单是什么？","gold_sources":[],"gold_answer":null}
+{"id":"n15","type":"no_answer","question":"2026-ZFCG-023 的合同履行期限是多长？","gold_sources":[],"gold_answer":null}
+{"id":"n16","type":"no_answer","question":"2026-ZFCG-020 中标结果公告中的中标金额是多少？","gold_sources":[],"gold_answer":null}
+{"id":"f04","type":"followup","question":"那投标保证金呢？","gold_sources":["notices/2026-ZFCG-004__招标公告__2026-11-27.json"],"gold_answer":"8 万元","history":[{"role":"user","content":"2026-ZFCG-004 的预算金额是多少？"}]}
+{"id":"f05","type":"followup","question":"那投标保证金呢？","gold_sources":["notices/2026-ZFCG-006__招标公告__2026-12-01.json"],"gold_answer":"0.9 万元","history":[{"role":"user","content":"2026-ZFCG-006 的预算金额是多少？"}]}
+{"id":"f06","type":"followup","question":"那注册资本要求呢？","gold_sources":["notices/2026-ZFCG-009__招标公告__2026-12-04.json"],"gold_answer":"不低于 100 万元","history":[{"role":"user","content":"2026-ZFCG-009 的预算金额是多少？"}]}
+{"id":"f07","type":"followup","question":"那预算呢？","gold_sources":["notices/2026-ZFCG-016__招标公告__2026-12-05.json"],"gold_answer":"310 万元","history":[{"role":"user","content":"2026-ZFCG-016 的资格要求是什么？"}]}
+{"id":"f08","type":"followup","question":"那资格要求是什么？","gold_sources":["notices/2026-ZFCG-018__招标公告__2026-12-07.json"],"gold_answer":"信息系统建设和服务能力评估 CS3 级及以上","history":[{"role":"user","content":"2026-ZFCG-018 的预算金额是多少？"}]}
+{"id":"f09","type":"followup","question":"那投标保证金呢？","gold_sources":["notices/2026-ZFCG-020__招标公告__2026-12-09.json"],"gold_answer":"4.6 万元","history":[{"role":"user","content":"2026-ZFCG-020 的预算金额是多少？"}]}
+{"id":"f10","type":"followup","question":"那类似业绩要求呢？","gold_sources":["notices/2026-ZFCG-024__招标公告__2026-12-13.json"],"gold_answer":"250 万元","history":[{"role":"user","content":"2026-ZFCG-024 的预算金额是多少？"}]}
+{"id":"f11","type":"followup","question":"那投标保证金呢？","gold_sources":["notices/2026-ZFCG-026__招标公告__2026-12-15.json"],"gold_answer":"5.4 万元","history":[{"role":"user","content":"2026-ZFCG-026 的预算金额是多少？"}]}
+{"id":"f12","type":"followup","question":"那资格要求是什么？","gold_sources":["notices/2026-ZFCG-027__招标公告__2026-12-16.json"],"gold_answer":"安防工程企业设计施工维护能力证书二级及以上","history":[{"role":"user","content":"2026-ZFCG-027 的预算金额是多少？"}]}
