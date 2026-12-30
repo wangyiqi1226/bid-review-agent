@@ -4,7 +4,8 @@ from pathlib import Path
 from langchain_core.messages import HumanMessage
 from app.retrieve.api import retrieve
 from app.retrieve.rewrite import rewrite
-
+from app.ingest.indexer import ensure_index
+ensure_index()
 
 rows=[json.loads(l) for l in Path("eval/golden.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
 

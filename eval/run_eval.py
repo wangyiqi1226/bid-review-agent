@@ -5,13 +5,15 @@ from pathlib import Path
 from app.config import settings
 from app.retrieve.api import retrieve
 from collections import defaultdict
-
+from app.ingest.indexer import ensure_index
 from langchain_core.messages import HumanMessage
 from app.retrieve.rewrite import rewrite
 
 def _query(r: dict) -> str:
     hist = [HumanMessage(content=m["content"]) for m in r.get("history", []) if m.get("role") == "user"]
     return rewrite(r["question"], hist) if hist else r["question"]
+
+ensure_index()
 
 
 def evaluate(path: str="eval/golden.jsonl",k: int=5,
