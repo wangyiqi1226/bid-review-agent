@@ -6,6 +6,7 @@ from app.runtime import get_db
 import hashlib
 import pickle
 from pathlib import Path
+import json
 
 def stable_id(doc)->str:
     h=hashlib.sha1()
@@ -52,6 +53,33 @@ def rebuild_bm25(db=None)->int:
     with open(settings.bm25_path,"wb") as f:
         pickle.dump(payload,f)
     return len(data["ids"])
+
+def _manifest_path() -> Path:
+    return Path(settings.bm25_path).parent / "index_manifest.json"
+
+def corpus_fingerprint() -> str:
+    h = hashlib.sha1()
+    for p in sorted((settings.data_dir / "notices").glob("*.json")):
+        h.update(p.name.encode("utf-8"))
+        h.update(b"\x00")
+        h.update(p.read_bytes())
+        h.update(b"\x00")
+    h.update(f"{settings.chunk_size}:{settings.chunk_overlap}:{settings.embed_model}:{settings.collection}".encode("utf-8"))
+    return h.hexdigest()
+
+def ensure_index() -> dict | None:
+    fp = corpus_fingerprint()
+    mp = _manifest_path()
+    if mp.exists():
+        try:
+            if json.loads(mp.read_text(encoding="utf-8")).get("fingerprint") == fp:
+                return None
+        except Exception:
+            pass
+    res = sync(rebuild=False)
+    mp.write_text(json.dumps({"fingerprint": fp, **res}, ensure_ascii=False), encoding="utf-8")
+    print("[index] 检测到语料变化，已增量更新:", res)
+    return res
 
 if __name__=="__main__":
     print(sync(rebuild="--rebuild" in __import__("sys").argv))
